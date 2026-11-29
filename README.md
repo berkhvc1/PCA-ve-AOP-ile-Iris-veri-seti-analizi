@@ -2,7 +2,10 @@
 
 Bu proje, Iris veri setine **Temel Bileşenler Analizi (PCA)** uygular. PCA, NumPy ile sıfırdan yazılmıştır ve scikit-learn ile doğrulanmıştır. Tüm adımlar **Aspect Oriented Programming (AOP)** yaklaşımıyla zamanlanır, loglanır, doğrulanır ve ölçülür.
 
-**Grup üyeleri:** _Ad Soyad - Öğrenci No_ (en fazla 3 kişi)
+**Grup üyeleri:**  
+Bekir Berk Kahveci  
+Berat Abdullah Mumcu  
+Halil Kerem Güler
 
 ## Özellikler
 
