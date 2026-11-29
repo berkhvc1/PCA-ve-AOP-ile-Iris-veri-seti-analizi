@@ -1,0 +1,48 @@
+2026-11-29 11:53:36,871 | INFO    | BAŞLADI  -> IrisPCAPipeline.load_data
+2026-11-29 11:53:36,879 | INFO    | SÜRE     :: IrisPCAPipeline.load_data = 7.182 ms
+2026-11-29 11:53:36,879 | INFO    | BİTTİ    <- IrisPCAPipeline.load_data (çıktı shape=(150, 5))
+2026-11-29 11:53:36,879 | INFO    | BAŞLADI  -> IrisPCAPipeline.describe_data
+2026-11-29 11:53:36,880 | INFO    | SÜRE     :: IrisPCAPipeline.describe_data = 1.385 ms
+2026-11-29 11:53:36,881 | INFO    | BİTTİ    <- IrisPCAPipeline.describe_data
+2026-11-29 11:53:36,881 | INFO    | Veri seti bilgisi: {"örnek_sayısı": 150, "özellik_sayısı": 4, "özellikler": ["sepal length (cm)", "sepal width (cm)", "petal length (cm)", "petal width (cm)"], "sınıflar": ["setosa", "versicolor", "virginica"], "sınıf_dağılımı": {"0": 50, "1": 50, "2": 50}, "eksik_değer": 0}
+2026-11-29 11:53:36,881 | INFO    | BAŞLADI  -> IrisPCAPipeline.preprocess
+2026-11-29 11:53:36,881 | INFO    | DOĞRULAMA :: IrisPCAPipeline.preprocess girdileri geçerli
+2026-11-29 11:53:36,881 | INFO    | SÜRE     :: IrisPCAPipeline.preprocess = 0.321 ms
+2026-11-29 11:53:36,881 | INFO    | BİTTİ    <- IrisPCAPipeline.preprocess (çıktı shape=(150, 4))
+2026-11-29 11:53:36,882 | INFO    | BAŞLADI  -> IrisPCAPipeline.fit_pca
+2026-11-29 11:53:36,882 | INFO    | DOĞRULAMA :: IrisPCAPipeline.fit_pca girdileri geçerli
+2026-11-29 11:53:36,882 | INFO    | SÜRE     :: IrisPCAPipeline.fit_pca = 0.623 ms
+2026-11-29 11:53:36,882 | INFO    | BİTTİ    <- IrisPCAPipeline.fit_pca (çıktı shape=(4, 2))
+2026-11-29 11:53:36,882 | INFO    | BAŞLADI  -> IrisPCAPipeline.transform_pca
+2026-11-29 11:53:36,882 | INFO    | DOĞRULAMA :: IrisPCAPipeline.transform_pca girdileri geçerli
+2026-11-29 11:53:36,882 | INFO    | SÜRE     :: IrisPCAPipeline.transform_pca = 0.180 ms
+2026-11-29 11:53:36,883 | INFO    | BİTTİ    <- IrisPCAPipeline.transform_pca (çıktı shape=(150, 2))
+2026-11-29 11:53:36,883 | INFO    | BAŞLADI  -> IrisPCAPipeline.plot_results
+2026-11-29 11:53:37,993 | INFO    | SÜRE     :: IrisPCAPipeline.plot_results = 1110.495 ms
+2026-11-29 11:53:37,994 | INFO    | BİTTİ    <- IrisPCAPipeline.plot_results
+2026-11-29 11:53:37,994 | INFO    | BAŞLADI  -> IrisPCAPipeline.save_report
+2026-11-29 11:53:38,000 | INFO    | SÜRE     :: IrisPCAPipeline.save_report = 6.000 ms
+2026-11-29 11:53:38,000 | INFO    | BİTTİ    <- IrisPCAPipeline.save_report
+2026-11-29 11:53:38,007 | INFO    | Açıklanan varyans (PC1, PC2): [0.7296 0.2285] | sklearn ile uyum: True
+2026-11-29 11:53:38,008 | INFO    | --- Hata senaryosu 1: NaN içeren veri ---
+2026-11-29 11:53:38,008 | INFO    | BAŞLADI  -> IrisPCAPipeline.preprocess
+2026-11-29 11:53:38,008 | INFO    | SÜRE     :: IrisPCAPipeline.preprocess = 0.044 ms
+2026-11-29 11:53:38,008 | ERROR   | DOĞRULAMA HATASI in IrisPCAPipeline.preprocess: Veride NaN (eksik) değer var.
+2026-11-29 11:53:38,008 | WARNING | Beklenen doğrulama hatası yakalandı: Veride NaN (eksik) değer var.
+2026-11-29 11:53:38,008 | INFO    | --- Hata senaryosu 2: geçersiz n_components ---
+2026-11-29 11:53:38,008 | INFO    | BAŞLADI  -> IrisPCAPipeline.fit_pca
+2026-11-29 11:53:38,008 | INFO    | DOĞRULAMA :: IrisPCAPipeline.fit_pca girdileri geçerli
+2026-11-29 11:53:38,008 | INFO    | SÜRE     :: IrisPCAPipeline.fit_pca = 0.146 ms
+2026-11-29 11:53:38,008 | ERROR   | DOĞRULAMA HATASI in IrisPCAPipeline.fit_pca: n_components geçersiz.
+2026-11-29 11:53:38,008 | WARNING | Beklenen pipeline hatası yakalandı: n_components geçersiz.
+2026-11-29 11:53:38,008 | INFO    | === PERFORMANS METRİKLERİ ===
+2026-11-29 11:53:38,008 | INFO    | metod                            çağrı   hata    toplam       ort       min       max bellek(KB)
+2026-11-29 11:53:38,008 | INFO    | IrisPCAPipeline.load_data            1      0     7.013     7.013     7.013     7.013       77.7
+2026-11-29 11:53:38,008 | INFO    | IrisPCAPipeline.describe_data        1      0     1.356     1.356     1.356     1.356       14.4
+2026-11-29 11:53:38,008 | INFO    | IrisPCAPipeline.preprocess           2      1     0.337     0.169     0.030     0.307       16.5
+2026-11-29 11:53:38,008 | INFO    | IrisPCAPipeline.fit_pca              2      1     0.740     0.370     0.132     0.607       11.3
+2026-11-29 11:53:38,008 | INFO    | IrisPCAPipeline.transform_pca        1      0     0.167     0.167     0.167     0.167        5.9
+2026-11-29 11:53:38,008 | INFO    | IrisPCAPipeline.plot_results         1      0  1105.225  1105.225  1105.225  1105.225    15759.1
+2026-11-29 11:53:38,008 | INFO    | IrisPCAPipeline.save_report          1      0     5.844     5.844     5.844     5.844      248.4
+2026-11-29 11:53:38,009 | INFO    | Özdeğerler: [2.9185 0.914  0.1468 0.0207]
+2026-11-29 11:53:38,009 | INFO    | Tamamlandı. Çıktılar 'outputs/' klasöründe.

@@ -1,0 +1,72 @@
+[
+  {
+    "method": "IrisPCAPipeline.load_data",
+    "calls": 1,
+    "errors": 0,
+    "total_ms": 7.012783999998717,
+    "avg_ms": 7.012783999998717,
+    "min_ms": 7.012783999998717,
+    "max_ms": 7.012783999998717,
+    "peak_mem_kb": 77.7490234375
+  },
+  {
+    "method": "IrisPCAPipeline.describe_data",
+    "calls": 1,
+    "errors": 0,
+    "total_ms": 1.3557940000001878,
+    "avg_ms": 1.3557940000001878,
+    "min_ms": 1.3557940000001878,
+    "max_ms": 1.3557940000001878,
+    "peak_mem_kb": 14.376953125
+  },
+  {
+    "method": "IrisPCAPipeline.preprocess",
+    "calls": 2,
+    "errors": 1,
+    "total_ms": 0.33714100000103997,
+    "avg_ms": 0.16857050000051998,
+    "min_ms": 0.029808000000741686,
+    "max_ms": 0.3073330000002983,
+    "peak_mem_kb": 16.5029296875
+  },
+  {
+    "method": "IrisPCAPipeline.fit_pca",
+    "calls": 2,
+    "errors": 1,
+    "total_ms": 0.7397310000030188,
+    "avg_ms": 0.3698655000015094,
+    "min_ms": 0.13229100000167193,
+    "max_ms": 0.6074400000013469,
+    "peak_mem_kb": 11.2734375
+  },
+  {
+    "method": "IrisPCAPipeline.transform_pca",
+    "calls": 1,
+    "errors": 0,
+    "total_ms": 0.16669200000052342,
+    "avg_ms": 0.16669200000052342,
+    "min_ms": 0.16669200000052342,
+    "max_ms": 0.16669200000052342,
+    "peak_mem_kb": 5.9423828125
+  },
+  {
+    "method": "IrisPCAPipeline.plot_results",
+    "calls": 1,
+    "errors": 0,
+    "total_ms": 1105.2250790000003,
+    "avg_ms": 1105.2250790000003,
+    "min_ms": 1105.2250790000003,
+    "max_ms": 1105.2250790000003,
+    "peak_mem_kb": 15759.146484375
+  },
+  {
+    "method": "IrisPCAPipeline.save_report",
+    "calls": 1,
+    "errors": 0,
+    "total_ms": 5.843844000001042,
+    "avg_ms": 5.843844000001042,
+    "min_ms": 5.843844000001042,
+    "max_ms": 5.843844000001042,
+    "peak_mem_kb": 248.3623046875
+  }
+]
